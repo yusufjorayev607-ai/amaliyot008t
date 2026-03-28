@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Tasbeeh</title>
+	<link rel="stylesheet" href="./style.css">
+
+</head>
+
+<body>
+
+
+	<header class="header">
+		<button class="icons" id="btn-clock">
+			<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"
+				class="size">
+				<path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
+			</svg>
+		</button>
+		<div class="icon-moon-sun">
+			<button class="icons moon " id="btn-moon">
+				<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"
+					class="size-6">
+					<path stroke-linecap="round" stroke-linejoin="round"
+						d="M21.752 15.002A9.72 9.72 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 0 0 9.002-5.998Z" />
+				</svg>
+			</button>
+			<button class="icons sun hidden" id="btn-sun">
+				<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"
+					class="size-6">
+					<path stroke-linecap="round" stroke-linejoin="round"
+						d="M12 3v2.25m6.364.386-1.591 1.591M21 12h-2.25m-.386 6.364-1.591-1.591M12 18.75V21m-4.773-4.227-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0Z" />
+				</svg>
+			</button>
+		</div>
+	</header>
+	<nav>
+		<ul>
+			<li class="namoz-vohtlari" id="namoz-vohtlari">
+				<h3 class="namoz-nomi" id="namoz-nomi">bomdod</h3>
+				<span class="qolgn-voht" id="namoz-bomdod">00:00</span>
+			</li>
+			<li class="namoz-vohtlari" id="namoz-vohtlari">
+				<h3 class="namoz-nomi" id="namoz-nomi">peshin</h3>
+				<span class="qolgn-voht" id="namoz-peshin">00:00</span>
+			</li>
+			<li class="namoz-vohtlari" id="namoz-vohtlari">
+				<h3 class="namoz-nomi" id="namoz-nomi">asr</h3>
+				<span class="qolgn-voht" id="namoz-asr">00:00</span>
+			</li>
+			<li class="namoz-vohtlari" id="namoz-vohtlari">
+				<h3 class="namoz-nomi" id="namoz-nomi">shom</h3>
+				<span class="qolgn-voht" id="namoz-shom">00:00</span>
+			</li>
+			<li class="namoz-vohtlari" id="namoz-vohtlari">
+				<h3 class="namoz-nomi" id="namoz-nomi">hufton</h3>
+				<span class="qolgn-voht" id="namoz-xufton">00:00</span>
+			</li>
+		</ul>
+	</nav>
+	<section class="timer">
+		<h3 class="timer-title" id="timer-title">Bomdod</h3>
+		<span class="qolgan-voht" id="qolgan-voht">00:00:00</span>
+	</section>
+	<main>
+		<div class="card card-after" id="card">
+			<h2 class="namuna" id="namuna">BISMILLAHU RAXMONU RAXIM</h2>
+			<div class="circle" id="circle">
+				<h1 class="sanoq" id="sanoq">0</h1>
+			</div>
+			<div class="btn">
+				<button class="btn-card reset" id="btn-reset">
+					<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+						stroke="currentColor" class="reset-1">
+						<path stroke-linecap="round" stroke-linejoin="round"
+							d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0 3.181 3.183a8.25 8.25 0 0 0 13.803-3.7M4.031 9.865a8.25 8.25 0 0 1 13.803-3.7l3.181 3.182m0-4.991v4.99" />
+					</svg></button>
+				<button class="btn-card sanaydi" id="btn-sanaydi">
+					SUBMITS
+				</button>
+			</div>
+		</div>
+	</main>
+
+	<script src="./js/dark.js"></script>
+	<script src="./js/api.js"></script>
+	<script src="./js/script.js"></script>
+</body>
+
+
+
+</html>
